@@ -1,0 +1,61 @@
+src/CheckTree/CheckTreeView.tsx
+  s_e5d5ab0dc872cd::t_0308137b1e7820 37,229,335-336
+src/Tree/TreeView.tsx
+  s_667bc8170f36ce::t_7b113e9fd74e79 23,225,282
+src/Tree/hooks/useFocusTree.ts
+  s_fcf0eedaab2289::t_f0899ac3697527 6,74-82,192-196,211
+src/Tree/test/Tree.controlled-search-expand.spec.tsx
+  s_de18a399ede8c7::t_939fa3697cd61e 22,25-31,38,83-123
+src/TreePicker/TreePicker.tsx
+  s_1a13be024a7562::t_40c9320ec71a3c 13,147-148,190,192-194
+src/internals/Tree/TreeProvider.tsx
+  s_1a13be024a7562::t_c2c3ac81281618 14-15,80-95,100-101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "65f6ffff81de1e60977841c4e178034c5a17c331",
+  "prompts": {},
+  "sessions": {
+    "s_1a13be024a7562": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cbb-fb65-70f2-abcd-6d4bbc03485b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yuxuan.weng <wengyx@trip.com>"
+    },
+    "s_667bc8170f36ce": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a22-72c2-73b1-a36a-6b904ad46967",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yuxuan.weng <wengyx@trip.com>"
+    },
+    "s_de18a399ede8c7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "10e9adfc-f472-4a53-9db3-19e6aa877854",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "yuxuan.weng <wengyx@trip.com>"
+    },
+    "s_e5d5ab0dc872cd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dd9d393e-a85b-4298-ac41-a43acea4c073",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "yuxuan.weng <wengyx@trip.com>"
+    },
+    "s_fcf0eedaab2289": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fc5011b4-bad5-4bb6-8bf8-d9ffad86935d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "yuxuan.weng <wengyx@trip.com>"
+    }
+  }
+}
